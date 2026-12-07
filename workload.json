@@ -1,0 +1,22 @@
+{
+  "workload": {
+    "artifact": "synthetic-8b-q4-v1",
+    "runtime": "demo-runtime-1",
+    "context_tokens": 8192,
+    "concurrency": 4,
+    "output_tokens": 256,
+    "kv_bytes": 2
+  },
+  "model": {
+    "resident_gib": 5,
+    "disk_gib": 5.5,
+    "layers": 32,
+    "kv_heads": 8,
+    "head_dim": 128
+  },
+  "runtime_reserve_gib": 3,
+  "min_per_user_tps": 15,
+  "max_p95_ttft_ms": 1500,
+  "min_runs": 20,
+  "currency": "USD"
+}

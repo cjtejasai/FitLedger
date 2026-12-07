@@ -1,0 +1,48 @@
+{
+  "currency": "USD",
+  "estimated_required_gib": 12.0,
+  "estimated_kv_gib": 4.0,
+  "offers": [
+    {
+      "name": "Example A",
+      "status": "passes_supplied_evidence",
+      "estimate_headroom_gib": 12.0,
+      "price": 2200,
+      "failures": [],
+      "missing": []
+    },
+    {
+      "name": "Example B",
+      "status": "needs_evidence",
+      "estimate_headroom_gib": 4.0,
+      "price": 1500,
+      "failures": [],
+      "missing": [
+        "no benchmark"
+      ]
+    },
+    {
+      "name": "Example D",
+      "status": "needs_evidence",
+      "estimate_headroom_gib": 12.0,
+      "price": 2000,
+      "failures": [],
+      "missing": [
+        "benchmark workload does not match"
+      ]
+    },
+    {
+      "name": "Example C",
+      "status": "reject",
+      "estimate_headroom_gib": -4.0,
+      "price": 800,
+      "failures": [
+        "estimated memory requirement exceeds usable pool"
+      ],
+      "missing": [
+        "no benchmark"
+      ]
+    }
+  ],
+  "warning": "Planning estimate, supplied evidence not independently authenticated. Full-context standard attention, one usable memory pool only."
+}

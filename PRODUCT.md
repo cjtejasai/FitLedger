@@ -1,0 +1,7 @@
+# Product brief
+Target: AI platform leads, on-prem integrators and procurement teams comparing inference machines.
+Pain: fitting model weights is not evidence that the target context, concurrency and latency are achievable. Vendor results may not match a buyer's workload.
+Inspiration: [YC Requests for Startups](https://www.ycombinator.com/rfs/) Winter 2027 emphasis on AI infrastructure and physical deployment.
+Evidence: [Transformers cache documentation](https://huggingface.co/docs/transformers/en/kv_cache) explains cache memory tradeoffs; [llama-bench documentation](https://github.com/ggml-org/llama.cpp/blob/master/tools/llama-bench/README.md) describes separate prompt and text generation benchmarks. Existing [LLM Capacity Planner](https://github.com/nemmusu/llm-capacity-planner) offers sizing and throughput estimates. FitLedger's initial wedge is an explicit buyer acceptance checklist that refuses to treat mismatched benchmark results as proof.
+Commercial hypothesis, not validated demand: free local CLI; paid shared procurement evidence workspace, benchmark connectors, exportable approval reports, integration support. Validate by interviewing buyers about their recent comparisons and asking them to run the same acceptance contract across two actual offers.
+Roadmap: structured evidence import, reproducible load-test reports, signed provenance and audited multi-pool topology modeling. No employer data or real vendor claims are included.

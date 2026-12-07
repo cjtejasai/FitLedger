@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Example A",
+    "usable_pool_gib": 24,
+    "free_disk_gib": 100,
+    "price": 2200,
+    "benchmark": {
+      "workload": {
+        "artifact": "synthetic-8b-q4-v1",
+        "runtime": "demo-runtime-1",
+        "context_tokens": 8192,
+        "concurrency": 4,
+        "output_tokens": 256,
+        "kv_bytes": 2
+      },
+      "source": "SYNTHETIC fixture, not real measurements",
+      "runs": 30,
+      "per_user_tps": 22,
+      "p95_ttft_ms": 1200,
+      "peak_pool_gib": 14
+    }
+  },
+  {
+    "name": "Example B",
+    "usable_pool_gib": 16,
+    "free_disk_gib": 100,
+    "price": 1500
+  },
+  {
+    "name": "Example C",
+    "usable_pool_gib": 8,
+    "free_disk_gib": 100,
+    "price": 800
+  },
+  {
+    "name": "Example D",
+    "usable_pool_gib": 24,
+    "free_disk_gib": 100,
+    "price": 2000,
+    "benchmark": {
+      "workload": {
+        "artifact": "synthetic-8b-q4-v1",
+        "runtime": "demo-runtime-1",
+        "context_tokens": 8192,
+        "concurrency": 1,
+        "output_tokens": 256,
+        "kv_bytes": 2
+      },
+      "source": "SYNTHETIC fixture, not real measurements",
+      "runs": 30,
+      "per_user_tps": 22,
+      "p95_ttft_ms": 1200,
+      "peak_pool_gib": 14
+    }
+  }
+]
